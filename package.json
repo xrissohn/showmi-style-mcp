@@ -1,0 +1,18 @@
+{
+  "name": "showmi-style-mcp",
+  "version": "1.0.0",
+  "description": "ShowMeLook ShowmiTalk Stylist MCP server for Kakao Agentic Player 10",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
